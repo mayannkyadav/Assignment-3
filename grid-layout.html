@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            padding: 10px;  
+        }
+
+        .header {
+            grid-column: 1 / 4;
+            background-color: #b1f1ff;
+        }
+
+        .sidebar {
+            background-color: #ffe0e0;
+        }
+
+        .main {
+            grid-column: 2 / 4;
+            background-color: #ffdcdc;
+        }
+
+        .box1 {
+            background-color: #ffd3d3;
+        }
+
+        .box2 {
+            background-color: #ffd6d6;
+        }
+
+        .box3 {
+            background-color: #ffcaca;
+        }
+
+        .footer {
+            grid-column: 1 / 4;
+            background-color: #88868c;
+        }
+
+        .item {
+            padding: 35px;
+            text-align: center;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Grid Layout</h2>
+
+    <div class="container">
+
+        <div class="item header">Header</div>
+
+        <div class="item sidebar">Sidebar</div>
+
+        <div class="item main">Main Content</div>
+
+        <div class="item box1">Box 1</div>
+
+        <div class="item box2">Box 2</div>
+
+        <div class="item box3">Box 3</div>
+
+        <div class="item footer">Footer</div>
+
+    </div>
+
+</body>
+</html>
